@@ -1,0 +1,10 @@
+# SO101 Minimal Teleoperation - Requirements
+# Optimized for constrained hardware (2GB RAM, 8GB storage)
+
+# Core - absolutely required
+pyserial>=3.5,<4.0          # Serial communication with motors
+pynput>=1.7.7,<1.9.0        # Keyboard input
+
+# Optional but recommended for full functionality
+# Uncomment if you need LeRobot integration:
+# feetech-servo-sdk>=1.0.0,<2.0.0  # Direct motor control (included in lerobot)

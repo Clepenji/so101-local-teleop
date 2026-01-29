@@ -1,0 +1,12 @@
+# SO101 Minimal Teleoperation - Full Requirements (with LeRobot)
+# Use this if you want full LeRobot integration
+
+# Core
+pyserial>=3.5,<4.0
+pynput>=1.7.7,<1.9.0
+
+# LeRobot minimal dependencies
+feetech-servo-sdk>=1.0.0,<2.0.0
+
+# Install LeRobot separately with minimal options:
+# pip install lerobot[feetech]
